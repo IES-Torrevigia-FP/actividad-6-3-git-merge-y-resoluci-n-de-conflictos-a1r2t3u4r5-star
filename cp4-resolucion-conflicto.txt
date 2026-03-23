@@ -1,0 +1,10 @@
+f431b10 (HEAD -> main) Resuelve conflicto en línea 2 combinando ambas versiones
+e75982b Modifica línea 2 en main
+32f0aac (version-alternativa) Modifica línea 2 en rama alternativa
+0226120 (capitulo-1) Añade línea para el capítulo 1
+b7344b2 Crea historia inicial en main
+081c4d7 (origin/main, origin/HEAD) add deadline
+04dd0a5 Initial commit
+
+
+Primero hice el merge y Git me marcó un conflicto en el archivo. Abrí historia.txt y vi las partes con <<<<<<<, ======= y >>>>>>>. Después decidí cómo dejar la línea combinando las dos versiones. Luego borré los marcadores, guardé el archivo, hice git add y finalmente un git commit para terminar el merge.

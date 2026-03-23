@@ -1,0 +1,8 @@
+git merge capitulo-1
+
+0226120 (HEAD -> main, capitulo-1) Añade línea para el capítulo 1
+b7344b2 Crea historia inicial en main
+081c4d7 (origin/main, origin/HEAD) add deadline
+04dd0a5 Initial commit
+
+Un merge sin conflicto es cuando Git junta dos ramas sin problemas porque no hay cambios en las mismas líneas. Entonces no hace falta arreglar nada a mano, Git lo hace solo.

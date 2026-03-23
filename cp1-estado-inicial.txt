@@ -1,0 +1,7 @@
+ * main
+
+artur@artur-VirtualBox:~/Documentos/actividad-6-3-merge-conflictos$ git log --oneline
+b7344b2 (HEAD -> main) Crea historia inicial en main
+081c4d7 (origin/main, origin/HEAD) add deadline
+04dd0a5 Initial commit
+
